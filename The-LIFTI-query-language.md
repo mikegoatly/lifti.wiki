@@ -12,7 +12,7 @@ west&nbsp;~3&nbsp;wing|**west** and **wing** must appear near to each other (wit
 west&nbsp;~>&nbsp;wing|**west** must be followed by **wing** closely (within 5 words - the default) in the text.
 west&nbsp;~3>&nbsp;wing|**west** must be followed by **wing** closely (within **3** words) in the text.
 west&nbsp;>>&nbsp;wing|**west** must precede **wing** anywhere in the text
-"the&nbsp;west&nbsp;wing"|The words the **west wing** must appear in sequence in the indexed text.
+"the&nbsp;west&nbsp;wing"|The words **the west wing** must appear in sequence in the indexed text.
 "notr*&nbsp;dam*"|A word starting with notr must be immediately followed by a word starting with dam, e.g. **Notre Dame**.
 
 Search terms can be combined and placed in parenthesis:
