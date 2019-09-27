@@ -4,16 +4,16 @@ Example|Meaning
 West|**West** must appear in the text.
 title:West|**West** must appear in the ***title*** field of an indexed object.
 doc*|Words that starts with **doc**ument must appear in the text.
-west & wing|The words **west** and **wing** must appear in the text.
-west wing|The words **west** and **wing** must appear in the text - the default operator is & if none is specified between search words.
-west \| wing|The words **west** or **wing** must appear in the text.
-west ~ wing|**west** and **wing** must appear near to each other (within 5 words - the default) in the text.
-west ~3 wing|**west** and **wing** must appear near to each other (within **3** words) in the text.
-west ~> wing|**west** must be followed by **wing** closely (within 5 words - the default) in the text.
-west ~3> wing|**west** must be followed by **wing** closely (within **3** words) in the text.
-west >> wing|**west** must precede **wing** anywhere in the text
-"the west wing"|The words the **west wing** must appear in sequence in the indexed text.
-"notr* dam*"|A word starting with notr must be immediately followed by a word starting with dam, e.g. **Notre Dame**.
+west&nbsp;&&nbsp;wing|The words **west** and **wing** must appear in the text.
+west&nbsp;wing|The words **west** and **wing** must appear in the text - the default operator is & if none is specified between search words.
+west&nbsp;\|&nbsp;wing|The words **west** or **wing** must appear in the text.
+west&nbsp;~&nbsp;wing|**west** and **wing** must appear near to each other (within 5 words - the default) in the text.
+west&nbsp;~3&nbsp;wing|**west** and **wing** must appear near to each other (within **3** words) in the text.
+west&nbsp;~>&nbsp;wing|**west** must be followed by **wing** closely (within 5 words - the default) in the text.
+west&nbsp;~3>&nbsp;wing|**west** must be followed by **wing** closely (within **3** words) in the text.
+west&nbsp;>>&nbsp;wing|**west** must precede **wing** anywhere in the text
+"the&nbsp;west&nbsp;wing"|The words the **west wing** must appear in sequence in the indexed text.
+"notr*&nbsp;dam*"|A word starting with notr must be immediately followed by a word starting with dam, e.g. **Notre Dame**.
 
 Search terms can be combined and placed in parenthesis:
 
