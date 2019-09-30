@@ -11,7 +11,7 @@ west&nbsp;~&nbsp;wing|**west** and **wing** must appear near to each other (with
 west&nbsp;~3&nbsp;wing|**west** and **wing** must appear near to each other (within **3** words) in the text.
 west&nbsp;~>&nbsp;wing|**west** must be followed by **wing** closely (within 5 words - the default) in the text.
 west&nbsp;~3>&nbsp;wing|**west** must be followed by **wing** closely (within **3** words) in the text.
-west&nbsp;>>&nbsp;wing|**west** must precede **wing** anywhere in the text
+west&nbsp;>&nbsp;wing|**west** must precede **wing** anywhere in the text
 "the&nbsp;west&nbsp;wing"|The words **the west wing** must appear in sequence in the indexed text.
 "notr*&nbsp;dam*"|A word starting with notr must be immediately followed by a word starting with dam, e.g. **Notre Dame**.
 
@@ -170,7 +170,7 @@ Same as Near (`~`) except that order is important in the positional intersection
 
 `cheese ~> cake` will match `"cheese and cake"` but not `"cake and cheese"`
 
-## Following (`>>`)
+## Following (`>`)
 Same as Near Following (`~>`) except there are no constraints on how far apart the words can be.
 
-`cheese >> cake` will match any text where `"cheese"` precedes `"cake"` in a given field.
+`cheese > cake` will match any text where `"cheese"` precedes `"cake"` in a given field.
