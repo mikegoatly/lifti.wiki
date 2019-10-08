@@ -2,7 +2,7 @@
 Example|Meaning
 -|-
 West|**West** must appear in the text.
-title:West|**West** must appear in the ***title*** field of an indexed object.
+title=West|**West** must appear in the ***title*** field of an indexed object.
 doc*|Words that starts with **doc**ument must appear in the text.
 west&nbsp;&&nbsp;wing|The words **west** and **wing** must appear in the text.
 west&nbsp;wing|The words **west** and **wing** must appear in the text - the default operator is & if none is specified between search words.
@@ -116,13 +116,13 @@ e.g. `(food & cake) | (cheese & biscuit)`
 
 ---
 
-## Field restrictions (`field:...`)
+## Field restrictions (`field=...`)
 
 These allow for restricting searches within a given field.
 
-`title:analysis | body:(chocolate & cake)` Searches for items with `"analysis"` in the title field *or both* `"chocolate"` and `"cake"` in the body field.
+`title=analysis | body=(chocolate & cake)` Searches for items with `"analysis"` in the title field *or both* `"chocolate"` and `"cake"` in the body field.
 
-`title:analysis food` Searches for items with `"analysis"` in the title field *and* `"food"` in *any* field.
+`title=analysis food` Searches for items with `"analysis"` in the title field *and* `"food"` in *any* field.
 
 ## Sequential text (`"..."`)
 
