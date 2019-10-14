@@ -26,6 +26,8 @@ Nodes written as recursive nested data structure
 
 ## For each child node
 
+|Size|Notes|
+|-|-|
 | Char | Match character |
 | n bytes | Child node data (Read using data structure in *Node data*) |
 
