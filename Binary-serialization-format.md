@@ -17,12 +17,16 @@
 
 |Size|Notes|
 |-|-|
-| 4 bytes (int) | Node Id  |
-| 4 bytes (int) | Intra-node text length |
+| Int32 | Node Id  |
+| Int32 | Intra-node text length |
+| Int32  | Match count |
+| Int32 | Child node count |
 | n bytes | Intra-node text (serialized as UTF-8) - not present if length 0 |
-| 4 bytes (int) | Child node count |
-| n bytes | Child node ids |
-| 4 bytes (int) | Match count |
+
+## For each child node
+
+| Char | Match character |
+| Int32 | Child node id |
 
 ## For each match
 
@@ -49,4 +53,4 @@
 # Terminator
 |Size|Notes|
 |-|-|
-| 4 bytes | _FFFFFFFF_ |
+| 4 bytes (int) | _FFFFFFFF_ (-1) |
