@@ -22,7 +22,7 @@ Nodes written as recursive nested data structure
 | Int32 | Intra-node text length |
 | Int32  | Match count |
 | Int32 | Child node count |
-| n bytes | Intra-node text (serialized as UTF-8) - not present if length 0 |
+| n Chars | Intra-node text - array of chars - not present if length 0 |
 
 ## For each child node
 
