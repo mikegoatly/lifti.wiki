@@ -1,23 +1,24 @@
 # Header
 
-|Offset|Size|Notes|
-|-|-|-|
-| 00 | 2 bytes |  Always 4C49 _LI_ - File identifier|
-| 02 | 2 bytes (ushort) | File version |
-| 04 | 4 bytes (int) | Item count |
+|Size|Notes|
+|-|-|
+| 2 bytes |  Always 4C49 _LI_ - File identifier|
+| UInt16 | File version |
+| Int32 | Item count |
 
-# _*item count* number of item records_
+# Item data _*item count* number of item records_
 
 |Size|Notes|
 |-|-|
-| 4 bytes (int) | Id |
+| Int32 | Id |
 | *[key size]* bytes | Key value |
 
-# _Unspecified number of node records_
+# Node data
+
+Nodes written as recursive nested data structure
 
 |Size|Notes|
 |-|-|
-| Int32 | Node Id  |
 | Int32 | Intra-node text length |
 | Int32  | Match count |
 | Int32 | Child node count |
@@ -26,31 +27,31 @@
 ## For each child node
 
 | Char | Match character |
-| Int32 | Child node id |
+| n bytes | Child node data (Read using data structure in *Node data*) |
 
 ## For each match
 
 |Size|Notes|
 |-|-|
-| 4 bytes (int) | Item Id  |
-| 4 bytes (int) | Indexed field count  |
+| Int32 | Item Id  |
+| Int32 | Indexed field count  |
 
 ### For each indexed field
 
 |Size|Notes|
 |-|-|
-| 1 byte | Field id |
-| 4 bytes (int) | Location count |
+| Byte | Field id |
+| Int32 | Location count |
 
 #### For each indexed location
 
 |Size|Notes|
 |-|-|
-| 4 bytes (int) | Word index |
-| 4 bytes (int) | Start offset |
-| 2 bytes (ushort) | Length |
+| Int32 | Word index |
+| Int32 | Start offset |
+| UInt16 | Length |
 
 # Terminator
 |Size|Notes|
 |-|-|
-| 4 bytes (int) | _FFFFFFFF_ (-1) |
+| Int32 | _FFFFFFFF_ (-1) |
