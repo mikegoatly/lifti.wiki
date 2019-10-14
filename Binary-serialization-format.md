@@ -1,3 +1,7 @@
+# Notes
+
+* All characters and strings written in UTF8 encoding.
+
 # Header
 
 |Size|Notes|
